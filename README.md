@@ -21,8 +21,8 @@
 
 - **Head of Product and Mobile App Development Lead** at **[Haze Couture](https://apps.apple.com/us/app/haze-couture-try-on-shop/id6759711912)**, live on the App Store
 - **First Class B.Sc. Computer Science**, **Covenant University** (2026)
-- **Tech Stack Focus:** Flutter/Dart, Node.js/Express, Python (FastAPI, Flask), PostgreSQL, MySQL, and RESTful APIs.
-- **Passionate about:** Scalable mobile architectures, interactive 3D UI workflows, and AI-driven automation tools.
+- Mostly Flutter and Dart, with SwiftUI where iOS needs it (widgets, Live Activities). Backends in Node.js/Express or Python (FastAPI, Flask), on PostgreSQL or MySQL.
+- Lately: features that run on the phone itself, like neFaRec's live form check through the camera and its scanner that names gym machines.
 
 ---
 
@@ -60,7 +60,7 @@
 
 - **SIWES360** | *Flutter, Dart, Node.js, Express.js, MySQL*  
   [Frontend Repo](https://github.com/mofixiu/siwes360) • [Backend Repo](https://github.com/mofixiu/siwes360Backend)  
-  A full-stack digital platform digitizing student internship logbook monitoring, featuring JWT-based RBAC across 4 user roles.
+  Replaces the paper SIWES (industrial training) logbook with one app for students, supervisors, schools and ITF, each with its own view.
 
 - **OtakuPlanner** | *Flutter, Dart, Node.js, Express.js, Gemini API*  
   [Frontend Repo](https://github.com/mofixiu/OtakuPlanner) • [Backend Repo](https://github.com/mofixiu/OtakuPlannerBackend)  
