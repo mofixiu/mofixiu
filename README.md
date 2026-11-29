@@ -1,10 +1,10 @@
-<h1 align="center">Hi there, I'm Mofiyinfoluwa 👋</h1>
+<h1 align="center">Hi there, I'm Mofiyinfoluwa</h1>
 <h3 align="center">Mobile Engineer</h3>
 
 <p align="center">
-  <a href="https://mofiyinebo.com"><b>🌐 Portfolio</b></a> •
-  <a href="https://www.linkedin.com/in/mofiyinfoluwa-ebo-57b65423a/"><b>💼 LinkedIn</b></a> •
-  <a href="mailto:ebomofiyin@outlook.com"><b>📧 Email</b></a>
+  <a href="https://mofiyinebo.com"><b>Portfolio</b></a> •
+  <a href="https://www.linkedin.com/in/mofiyinfoluwa-ebo-57b65423a/"><b>LinkedIn</b></a> •
+  <a href="mailto:ebomofiyin@outlook.com"><b>Email</b></a>
 </p>
 
 <p align="center">
@@ -17,16 +17,16 @@
 
 ---
 
-### 🌟 About Me
+### About Me
 
-- 📱 **Head of Product and Mobile App Development Lead** at **[Haze Couture](https://apps.apple.com/us/app/haze-couture-try-on-shop/id6759711912)**, live on the App Store
-- 🎓 **First Class B.Sc. Computer Science**, **Covenant University** (2026)
-- ⚙️ **Tech Stack Focus:** Flutter/Dart, Node.js/Express, Python (FastAPI, Flask), PostgreSQL, MySQL, and RESTful APIs.
-- 🚀 **Passionate about:** Scalable mobile architectures, interactive 3D UI workflows, and AI-driven automation tools.
+- **Head of Product and Mobile App Development Lead** at **[Haze Couture](https://apps.apple.com/us/app/haze-couture-try-on-shop/id6759711912)**, live on the App Store
+- **First Class B.Sc. Computer Science**, **Covenant University** (2026)
+- **Tech Stack Focus:** Flutter/Dart, Node.js/Express, Python (FastAPI, Flask), PostgreSQL, MySQL, and RESTful APIs.
+- **Passionate about:** Scalable mobile architectures, interactive 3D UI workflows, and AI-driven automation tools.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="45" height="45" style="margin-right:15px;"/>
@@ -40,35 +40,35 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-- 👗 **HAZE COUTURE** | *Flutter, Dart, 3D try-on, Apple Pay, Live Activities*  
-  🔗 [App Store](https://apps.apple.com/us/app/haze-couture-try-on-shop/id6759711912)  
+- **HAZE COUTURE** | *Flutter, Dart, 3D try-on, Apple Pay, Live Activities*  
+  [App Store](https://apps.apple.com/us/app/haze-couture-try-on-shop/id6759711912)  
   A virtual try-on and shopping app: shoppers scan their body once, then see clothes on their own 3D mannequin. I led the Flutter app from handover to its App Store launch.
 
-- 🏋️ **NEFAREC** | *Flutter, Dart, Riverpod, Drift, SwiftUI, Node.js, PostgreSQL*  
-  🔗 [Frontend Repo](https://github.com/mofixiu/neFaRecmobile) • [Backend Repo](https://github.com/mofixiu/neFaRecbackend)  
+- **NEFAREC** | *Flutter, Dart, Riverpod, Drift, SwiftUI, Node.js, PostgreSQL*  
+  [Frontend Repo](https://github.com/mofixiu/neFaRecmobile) • [Backend Repo](https://github.com/mofixiu/neFaRecbackend)  
   A workout tracker that starts from the routine you already have: paste it from a note or a chat, check what it read, then train it with a set table, rest timers and a Live Activity. Works offline.
 
-- 📦 **WORKOUT_PARSER** | *Dart package*  
-  🔗 [pub.dev](https://pub.dev/packages/workout_parser) • [Repo](https://github.com/mofixiu/workout_parser) • [Try it](https://workoutparse.mofiyinebo.com)  
+- **WORKOUT_PARSER** | *Dart package*  
+  [pub.dev](https://pub.dev/packages/workout_parser) • [Repo](https://github.com/mofixiu/workout_parser) • [Try it](https://workoutparse.mofiyinebo.com)  
   neFaRec's routine parser, published on pub.dev. It turns plain-text routines into days, sets, reps, holds, rest and supersets, matched against 884 exercises.
 
-- 📈 **HYBSTOCKADVISOR** | *Flutter, Dart, Python, FastAPI, PostgreSQL, FinBERT*  
-  🔗 [Frontend Repo](https://github.com/mofixiu/hybstockadvisor) • [Backend Repo](https://github.com/mofixiu/hybridstockinvestmentadvisor)  
+- **HYBSTOCKADVISOR** | *Flutter, Dart, Python, FastAPI, PostgreSQL, FinBERT*  
+  [Frontend Repo](https://github.com/mofixiu/hybstockadvisor) • [Backend Repo](https://github.com/mofixiu/hybridstockinvestmentadvisor)  
   A stock advisor for the Nigerian Exchange combining technical analysis with sentiment from a FinBERT model fine-tuned on Nigerian investor posts.
 
-- 📋 **SIWES360** | *Flutter, Dart, Node.js, Express.js, MySQL*  
-  🔗 [Frontend Repo](https://github.com/mofixiu/siwes360) • [Backend Repo](https://github.com/mofixiu/siwes360Backend)  
+- **SIWES360** | *Flutter, Dart, Node.js, Express.js, MySQL*  
+  [Frontend Repo](https://github.com/mofixiu/siwes360) • [Backend Repo](https://github.com/mofixiu/siwes360Backend)  
   A full-stack digital platform digitizing student internship logbook monitoring, featuring JWT-based RBAC across 4 user roles.
 
-- 🗓️ **OtakuPlanner** | *Flutter, Dart, Node.js, Express.js, Gemini API*  
-  🔗 [Frontend Repo](https://github.com/mofixiu/OtakuPlanner) • [Backend Repo](https://github.com/mofixiu/OtakuPlannerBackend)  
+- **OtakuPlanner** | *Flutter, Dart, Node.js, Express.js, Gemini API*  
+  [Frontend Repo](https://github.com/mofixiu/OtakuPlanner) • [Backend Repo](https://github.com/mofixiu/OtakuPlannerBackend)  
   A productivity planner for anime fans: tasks on a calendar, recurring tasks typed in plain English, a daily streak, badges and a planning assistant that suggests times.
 
 ---
 
-📊 Contribution Graph
+### Contribution Graph
 
 
 
@@ -82,7 +82,7 @@
 
 </p>
 
-### 📫 Connect With Me
+### Connect With Me
 
 - **Portfolio:** [mofiyinebo.com](https://mofiyinebo.com)
 - **CV:** [cv.mofiyinebo.com](https://cv.mofiyinebo.com)
